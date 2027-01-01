@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ronak-si/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Ronak-si/Leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/Ronak-si/Leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [1201-ugly-number-iii](https://github.com/Ronak-si/Leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -720,4 +721,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0877-stone-game](https://github.com/Ronak-si/Leetcode-solutions/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Ronak-si/Leetcode-solutions/tree/master/1406-stone-game-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ronak-si/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
